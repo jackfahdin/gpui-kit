@@ -260,6 +260,7 @@ windows = { workspace = true, features = [
 ] }
 
 [dev-dependencies]
+gpui-component = { path = ".", features = ["test-support"] }
 gpui = { workspace = true, features = ["test-support"] }
 gpui-fast = { workspace = true, features = ["test-support"] }
 indoc = "2"
