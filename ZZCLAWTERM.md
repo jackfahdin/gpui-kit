@@ -8,7 +8,7 @@ the `nyaterm` branch.
 - Branch: `nyaterm`
 - Previous upstream revision: `a4c92a92dfe87c194a2f2859468f6d80b936c2ae`
 - Merged upstream revision: `d8a11025b4cb1b279cc8548b004436113611cfb2`
-- Coherent Zed revision: `dcb695cf4af8d3947e345a773579337bbaa02994`
+- Coherent Zed revision: `d546d5176c9f01716ced403ae7717b7084e42388`
 
 ## Local changes
 
@@ -44,7 +44,7 @@ Merge `nyakang/gpui-kit` `d8a11025b4cb1b279cc8548b004436113611cfb2`
 while preserving the owned-fork dependency policy and local test-support fixes.
 
 - Keep all six Zed dependencies on `jackfahdin/zed` at
-  `dcb695cf4af8d3947e345a773579337bbaa02994`; Cargo regenerated the lockfile
+  `d546d5176c9f01716ced403ae7717b7084e42388`; Cargo regenerated the lockfile
   with one corresponding source identity.
 - Keep the pin check pointed at the owned fork and retain the quoted native
   facade test command in the branch workflow.
@@ -76,3 +76,9 @@ failures. The resolved graph contains 23 packages from one `jackfahdin/zed`
 source at the coherent revision and no `nyakang/zed` package. Bun is not
 installed on this host, so `bun script/check-gpui-pin.ts` remains covered by the
 branch workflow rather than local execution.
+
+The coherent Zed revision was subsequently advanced to
+`d546d5176c9f01716ced403ae7717b7084e42388` to include the macOS Objective-C
+fixture and headless owned-upload CI fixes. Cargo regenerated 23 package source
+entries to the same revision. The complete Base/Component suite again passed
+1813 + 863 tests, and formatting and locked metadata resolution passed.
